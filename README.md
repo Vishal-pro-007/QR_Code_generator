@@ -30,5 +30,3 @@ The final QR code is saved as an image file, which you can scan using any smartp
 ## 📄 License
 
 This project is free to use, modify, and include in your own applications.
-
-If you'd like, I can also add sections such as "Project Structure," "Future Enhancements," or "Contributing."
